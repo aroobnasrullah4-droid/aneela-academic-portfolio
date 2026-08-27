@@ -1,0 +1,27 @@
+- [x] Generate a professional women icon for the profile portrait frame.
+- [x] Update the portfolio profile image reference to the new icon.
+- [x] Verify the icon frame is clear on desktop and mobile, then save the revised version.
+- [x] Upload the supplied Tamgha-e-Imtiaz medal image as a website asset.
+- [x] Add a Tamgha-e-Imtiaz recipient recognition panel to the main page.
+- [x] Verify the award panel at desktop and mobile sizes, then save the revision.
+- [x] Add a configurable YouTube featured-video section to the home page.
+- [x] Add an academic impact snapshot adapted from the supplied reference style.
+- [x] Add a concise research-story section and document how to replace the video URL.
+- [x] Verify the updated home page on desktop and mobile, then save the revision.
+- [x] Add a clean Media and Talks card row suited to the academic portfolio.
+- [x] Use only research-relevant image treatments and exclude unrelated reference imagery.
+- [x] Verify the refined home page on desktop and mobile, then save the revision.
+- [x] Create original visuals for Research, Teaching, and Academic Leadership cards.
+- [x] Add the three academic feature cards to the main portfolio page.
+- [x] Verify the new visual feature section on desktop and mobile, then save the revision.
+- [x] Create original visual assets for the Research Briefings feature.
+- [x] Replace the three-card academic feature section with a full editorial Research Briefings section.
+- [x] Verify the Research Briefings section on desktop and mobile, then save the revision.
+- [x] Replace the generic LinkedIn link with the verified profile URL.
+- [x] Verify the updated profile link and save the revision.
+- [x] Create an original science visual for the Research Spotlight.
+- [x] Add the single Research Spotlight feature to the portfolio.
+- [x] Verify the focused Research Spotlight on desktop and mobile, then save the revision.
+- [x] Prepare the portfolio repository and external-hosting configuration for Cloudflare Pages.
+- [ ] Create a private GitHub repository and push the portfolio source code.
+- [ ] Provide the user with the exact Cloudflare Pages deployment settings and repository handoff.
