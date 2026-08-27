@@ -123,6 +123,11 @@ export const teaching = [
     body: "Supervised seven PhD graduates now serving across academia and research organizations, co-supervised one further PhD graduate, and currently supervises three doctoral researchers.",
   },
   {
+    heading: "Master’s laboratory supervision",
+    institution: "Department of Computer & Information Sciences, PIEAS",
+    body: "Research-led supervision of Master’s students in laboratory and computational projects, supporting problem formulation, experimental design, simulation, data analysis, technical reporting, and research presentation.",
+  },
+  {
     heading: "Computational intelligence and AI",
     institution: "Department of Computer & Information Sciences, PIEAS",
     body: "Advanced teaching and research mentoring in artificial intelligence, neural networks, evolutionary computation, machine learning, and mathematical modelling.",
