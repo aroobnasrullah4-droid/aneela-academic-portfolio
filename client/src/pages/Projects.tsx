@@ -5,6 +5,7 @@
 import { ArrowUpRight } from "lucide-react";
 import { AcademicLayout } from "@/components/AcademicLayout";
 import { projects } from "@/data/portfolio";
+import { Link } from "wouter";
 import { managedAsset } from "@/lib/managedAssets";
 
 export default function Projects() {
@@ -16,7 +17,7 @@ export default function Projects() {
         <p className="lead">Current and continuing lines of enquiry connecting computational intelligence to physics, engineered systems, health, and security.</p>
       </section>
       <section className="research-spotlight" aria-labelledby="spotlight-title">
-        <img src={managedAsset("/manus-storage/research-spotlight-intelligent-systems_84c59881.png")} alt="Intelligent systems research combining computational modelling and physical sensors" />
+        <img src={managedAsset("/manus-storage/abstract-research-mural-hero_62fe70fc.png")} alt="Abstract mural artwork representing intelligent systems research" />
         <div className="research-spotlight-overlay">
           <p className="eyebrow">Research spotlight</p>
           <h2 id="spotlight-title">Intelligent systems for high-impact challenges.</h2>
@@ -32,7 +33,7 @@ export default function Projects() {
               <h2>{project.title}</h2>
               <p>{project.body}</p>
               <div className="tag-row">{project.tags.map((tag) => <span key={tag}>{tag}</span>)}</div>
-              <a href="/contact" className="text-action">Discuss this research <ArrowUpRight size={16} /></a>
+              <div className="project-actions"><Link href={`/projects/${project.slug}`} className="text-action">View project details <ArrowUpRight size={16} /></Link><Link href="/contact" className="project-contact-link">Discuss this research</Link></div>
             </div>
           </article>
         ))}

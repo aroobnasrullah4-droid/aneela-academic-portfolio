@@ -8,6 +8,7 @@ import CurriculumVitae from "./pages/CurriculumVitae";
 import Home from "./pages/Home";
 import NotFound from "./pages/NotFound";
 import Projects from "./pages/Projects";
+import ProjectDetail from "./pages/ProjectDetail";
 import Publications from "./pages/Publications";
 import Teaching from "./pages/Teaching";
 
@@ -16,6 +17,7 @@ function Router() {
     <Route path="/" component={Home} />
     <Route path="/publications" component={Publications} />
     <Route path="/projects" component={Projects} />
+    <Route path="/projects/:slug" component={ProjectDetail} />
     <Route path="/teaching" component={Teaching} />
     <Route path="/cv" component={CurriculumVitae} />
     <Route path="/contact" component={Contact} />

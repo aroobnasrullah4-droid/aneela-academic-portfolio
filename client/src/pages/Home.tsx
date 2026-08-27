@@ -94,7 +94,7 @@ export default function Home() {
         <div className="briefings-topline"><span>Latest insight</span><div /></div>
         <div className="research-briefings-grid">
           <article className="featured-briefing">
-            <img src={managedAsset("/manus-storage/research-briefing-featured-ai_eab58f92.png")} alt="Applied AI and engineering research workspace" />
+            <img src={managedAsset("/manus-storage/abstract-research-threads_f7cef748.png")} alt="Abstract artwork representing computational research threads" />
             <div className="featured-briefing-copy">
               <p className="eyebrow">Research briefing</p>
               <h2 id="briefings-heading">Building dependable intelligence for complex systems</h2>
@@ -115,7 +115,7 @@ export default function Home() {
           </aside>
         </div>
         <article className="seminar-briefing">
-          <img src={managedAsset("/manus-storage/research-briefing-seminar_642b348d.png")} alt="Postgraduate research seminar" />
+          <img src={managedAsset("/manus-storage/abstract-collaboration-study_f5f34582.png")} alt="Abstract artwork representing scholarly collaboration" />
           <div><p className="eyebrow">Research culture</p><h3>Inquiry, mentorship, and collaboration</h3><p>Research grows through thoughtful questions, careful methods, and the exchange of ideas across disciplines.</p></div>
         </article>
       </section>

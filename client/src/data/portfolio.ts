@@ -68,24 +68,51 @@ export const publications: Publication[] = [
   },
 ];
 
-export const projects = [
+export type Project = {
+  slug: string;
+  title: string;
+  body: string;
+  image: string;
+  tags: string[];
+  overview: string;
+  focusAreas: string[];
+  methods: string[];
+  contribution: string;
+};
+
+export const projects: Project[] = [
   {
+    slug: "intelligent-computational-systems",
     title: "Intelligent computational systems",
     body: "Research on neural, evolutionary, and hybrid computing methods that make complex physical and engineered systems more tractable, interpretable, and reliable.",
     image: managedAsset("/manus-storage/research-workplace-humanity_1012c449.png"),
     tags: ["Deep learning", "Optimization", "Computational intelligence"],
+    overview: "This research strand develops intelligent computational approaches for systems where physical complexity, nonlinear behaviour, and uncertainty call for more adaptable analytical tools.",
+    focusAreas: ["Neural and evolutionary computing", "Nonlinear and hybrid dynamical systems", "Interpretable optimisation and model design"],
+    methods: ["Mathematical modelling", "Machine learning and deep learning", "Evolutionary optimisation", "Computational experiments"],
+    contribution: "The project supports dependable modelling and decision-making in engineered and scientific systems, while keeping interpretability and practical relevance at the centre.",
   },
   {
+    slug: "piezoelectric-transducers-smart-devices",
     title: "Piezoelectric transducers and smart devices",
     body: "Design, modelling, and optimisation of transducers, actuators, and sensors using novel computational mechanisms and data-driven strategies.",
     image: managedAsset("/manus-storage/research-language-power_c0bf740e.png"),
     tags: ["Piezoelectricity", "Sensors", "Modelling"],
+    overview: "This line of enquiry combines the physics of smart materials with advanced computational methods to improve the design and optimisation of transducers, actuators, and sensing devices.",
+    focusAreas: ["Piezoelectric material behaviour", "Smart sensors and actuators", "Design optimisation for engineered devices"],
+    methods: ["Physical system modelling", "Computational optimisation", "Data-driven parameter estimation", "Performance simulation"],
+    contribution: "The work provides a rigorous pathway from device-level models to design choices that can improve sensitivity, performance, and engineering applicability.",
   },
   {
+    slug: "secure-dependable-ai",
     title: "Secure and dependable AI",
     body: "Machine learning research for anomaly detection, network security, medical image analysis, and robust decision support in high-consequence contexts.",
     image: "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1000&q=80",
     tags: ["Cybersecurity", "XAI", "Health AI"],
+    overview: "This research investigates machine learning systems for high-consequence settings, where reliability, security, transparent reasoning, and robust decision support are essential.",
+    focusAreas: ["Anomaly and intrusion detection", "Explainable artificial intelligence", "Medical image analysis", "Robust decision support"],
+    methods: ["Deep learning", "Feature attention and explainability", "Adversarial robustness", "Performance evaluation on complex data"],
+    contribution: "The project advances methods that help practitioners identify risks, interpret AI-supported results, and use intelligent systems with greater confidence.",
   },
 ];
 
