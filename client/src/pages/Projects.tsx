@@ -17,7 +17,7 @@ export default function Projects() {
         <p className="lead">Current and continuing lines of enquiry connecting computational intelligence to physics, engineered systems, health, and security.</p>
       </section>
       <section className="research-spotlight" aria-labelledby="spotlight-title">
-        <img src={managedAsset("/manus-storage/abstract-research-mural-hero_62fe70fc.png")} alt="Abstract mural artwork representing intelligent systems research" />
+        <img src={managedAsset("/manus-storage/user-abstract-science-spotlight_97ba6ef1.png")} alt="Abstract science artwork representing intelligent systems research" />
         <div className="research-spotlight-overlay">
           <p className="eyebrow">Research spotlight</p>
           <h2 id="spotlight-title">Intelligent systems for high-impact challenges.</h2>
