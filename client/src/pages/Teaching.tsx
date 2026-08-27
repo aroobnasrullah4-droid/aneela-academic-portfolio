@@ -13,6 +13,17 @@ export default function Teaching() {
         <h1>Teaching</h1>
         <p className="lead">Teaching, doctoral supervision, and academic evaluation are grounded in a commitment to rigorous computational research and supportive scholarly mentorship.</p>
       </section>
+      <section className="teaching-philosophy" aria-labelledby="teaching-philosophy-heading">
+        <div className="philosophy-title"><p>Guiding principle</p><h2 id="teaching-philosophy-heading">Teaching &amp; supervision philosophy</h2></div>
+        <div className="philosophy-content">
+          <p>I see postgraduate teaching and laboratory supervision as a shared process of disciplined inquiry. Students should be supported to ask meaningful questions, test ideas carefully, communicate their reasoning, and develop the confidence to work independently.</p>
+          <div className="philosophy-principles">
+            <div><strong>Inquiry</strong><span>Start with clear research questions and intellectual curiosity.</span></div>
+            <div><strong>Rigour</strong><span>Use careful methods, reproducible practice, and constructive feedback.</span></div>
+            <div><strong>Mentorship</strong><span>Offer inclusive guidance that responds to each student’s stage of development.</span></div>
+          </div>
+        </div>
+      </section>
       <div className="teaching-list">
         {teaching.map((entry) => (
           <article className="teaching-card" key={entry.heading}>
