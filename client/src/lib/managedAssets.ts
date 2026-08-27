@@ -1,6 +1,6 @@
 /**
- * The managed portfolio loads its visual assets from same-origin storage paths.
- * The separate Cloudflare Pages export packages copies of these assets alongside its build.
+ * Cloudflare Pages export: visual assets and the CV are bundled in
+ * client/public/manus-storage and remain same-origin after deployment.
  */
 export function managedAsset(path: string) {
   return path;
