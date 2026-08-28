@@ -4,6 +4,8 @@
  */
 import { AcademicLayout } from "@/components/AcademicLayout";
 import { teaching } from "@/data/portfolio";
+import { ArrowUpRight } from "lucide-react";
+import { Link } from "wouter";
 
 export default function Teaching() {
   return (
@@ -33,6 +35,7 @@ export default function Teaching() {
           </article>
         ))}
       </div>
+      <Link href="/researchers" className="teaching-researchers-link">View PhD Researchers &amp; Alumni <ArrowUpRight size={16} /></Link>
     </AcademicLayout>
   );
 }

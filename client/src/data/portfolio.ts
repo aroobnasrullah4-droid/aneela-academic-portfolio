@@ -144,6 +144,26 @@ export const teaching = [
   },
 ];
 
+export type DoctoralResearcher = {
+  name: string;
+  role: string;
+  institution: string;
+  researchAreas: string[];
+  supervision: "PhD researcher" | "Co-supervised PhD researcher";
+};
+
+export const doctoralResearchers: DoctoralResearcher[] = [
+  { name: "Dr. Ammara Mehmood", role: "Lecturer", institution: "RMIT University, Melbourne, Australia", researchAreas: ["Computational intelligence", "System modelling", "Parameter estimation"], supervision: "PhD researcher" },
+  { name: "Dr. Farah Shahid", role: "Lecturer", institution: "University College Birmingham, United Kingdom", researchAreas: ["Renewable-energy forecasting", "Deep learning", "Wind-power prediction"], supervision: "PhD researcher" },
+  { name: "Dr. Anabia Sohail", role: "Assistant Professor; postdoctoral appointment listed in the CV", institution: "Air University; Khalifa University, United Arab Emirates", researchAreas: ["Medical image analysis", "Deep learning", "Cancer histopathology"], supervision: "PhD researcher" },
+  { name: "Dr. Sidra Naz", role: "Postdoctoral researcher", institution: "Old Dominion University, Norfolk, Virginia, United States", researchAreas: ["Piezoelectric transducers", "Evolutionary optimisation", "Intelligent computing"], supervision: "PhD researcher" },
+  { name: "Dr. Earum Mushtaq", role: "Assistant Professor", institution: "Air University, Pakistan", researchAreas: ["Intrusion detection", "Deep learning", "Cybersecurity"], supervision: "PhD researcher" },
+  { name: "Dr. Madiha Hameed", role: "Position not specified in the supplied CV", institution: "University of Gujrat, Pakistan", researchAreas: ["Medical image analysis", "Skin cancer detection", "Deep learning"], supervision: "PhD researcher" },
+  { name: "Dr. Asima Akber Abbasi", role: "Position not specified in the supplied CV", institution: "NESCOM, Pakistan", researchAreas: ["Explainable AI", "Zero-day attack detection", "Network security"], supervision: "PhD researcher" },
+  { name: "Dr. Saira Mudassar", role: "Current position not specified in the supplied CV", institution: "Institution not specified in the supplied CV", researchAreas: ["Wind-power forecasting", "Deep learning", "Environmental modelling"], supervision: "PhD researcher" },
+  { name: "Dr. Noman Yousaf", role: "Position not specified in the supplied CV", institution: "Air University, Pakistan", researchAreas: ["Computational heuristics", "Differential equations", "Genetic algorithms"], supervision: "Co-supervised PhD researcher" },
+];
+
 export const academicPositions = [
   ["Mar 2025 – present", "Dean (Research)"],
   ["Jul 2017 – present", "Full Professor, Deputy Chief Scientist since 2019 — PIEAS, Islamabad"],

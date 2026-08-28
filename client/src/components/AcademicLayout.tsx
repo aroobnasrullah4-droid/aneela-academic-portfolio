@@ -15,6 +15,7 @@ const navItems: NavItem[] = [
   { label: "Publications", href: "/publications" },
   { label: "Projects", href: "/projects" },
   { label: "Teaching", href: "/teaching" },
+  { label: "Researchers", href: "/researchers" },
   { label: "CV", href: "/cv" },
   { label: "Contact", href: "/contact" },
 ];
