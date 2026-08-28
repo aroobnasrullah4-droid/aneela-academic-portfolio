@@ -75,7 +75,7 @@ export function AcademicLayout({ children }: { children: ReactNode }) {
       </main>
 
       <footer className="site-footer">
-        <p>© 2026 Aneela Zameer Jaafery <span aria-hidden="true">·</span> <Link href="/contact">Privacy Policy</Link></p>
+        <p>© 2026 Aneela Zameer Jaafery <span aria-hidden="true">·</span> <Link href="/contact">Privacy Policy</Link> <span aria-hidden="true">·</span> Designed by Abdul Basit</p>
       </footer>
     </div>
   );
